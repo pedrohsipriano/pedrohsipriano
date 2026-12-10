@@ -2,7 +2,7 @@
 ---
 ### Sobre mim:
 - 🎮 Curto **games**, **HQs**, **filmes** e **séries**!  
-- 🌍 Moro em **Ceilândia-DF** e tenho **23 anos**.  
+- 🌍 Moro em **Ceilândia-DF** e tenho **24 anos**.  
 - 🎓 Estudo **Ciência da Computação** na **UDF**.  
 - 💼 Trabalho na **TI da CNDL (Confederação Nacional de Dirigentes Lojistas)**.  
 
