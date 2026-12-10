@@ -1,7 +1,7 @@
 ### Olá, eu sou o Pedro Henrique! 👋
 ---
 ### Sobre mim:
-- 🎮 Amo **games**, **HQs**, **filmes** e **séries**!  
+- 🎮 Curto **games**, **HQs**, **filmes** e **séries**!  
 - 🌍 Moro em **Ceilândia-DF** e tenho **23 anos**.  
 - 🎓 Estudo **Ciência da Computação** na **UDF**.  
 - 💼 Trabalho na **TI da CNDL (Confederação Nacional de Dirigentes Lojistas)**.  
